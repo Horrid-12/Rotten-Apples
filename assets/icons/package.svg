@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Package">
+  <path fill="#d7ccc8" d="M12 2l9 4.5-9 4.5-9-4.5z"/>
+  <path fill="#a1887f" d="M3 6.5l9 4.5v11l-9-4.5z"/>
+  <path fill="#8d6e63" d="M21 6.5L12 11v11l9-4.5z"/>
+  <path fill="#6d4c41" d="M7.5 4.25l9 4.5v2.75l-9-4.5z"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Game controller">
+  <path fill="#37474f" d="M7.5 7h9C19 7 21 9 21 11.7c0 3.1-1.6 5.6-3.7 5.6-1 0-1.8-.5-2.5-1.3l-.9-.9c-.4-.4-1-.7-1.6-.7h-.6c-.6 0-1.2.3-1.6.7l-.9.9C8.5 16.8 7.7 17.3 6.7 17.3 4.6 17.3 3 14.8 3 11.7 3 9 5 7 7.5 7z"/>
+  <path fill="#eceff1" d="M8 9.6h1.6V8h1.4v1.6h1.6v1.4H11v1.7H9.6V11H8z"/>
+  <circle cx="16" cy="9.3" r="1" fill="#66bb6a"/>
+  <circle cx="18.3" cy="11.3" r="1" fill="#ef5350"/>
+  <circle cx="16" cy="13.3" r="1" fill="#42a5f5"/>
+  <circle cx="13.7" cy="11.3" r="1" fill="#ffca28"/>
+</svg>

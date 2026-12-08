@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Sparkles">
+  <path fill="#fbc02d" d="M10.5 3l1.6 4.4L16.5 9l-4.4 1.6L10.5 15 8.9 10.6 4.5 9l4.4-1.6z"/>
+  <path fill="#fdd835" d="M17.5 13.5l1 2.7 2.7 1-2.7 1-1 2.7-1-2.7-2.7-1 2.7-1z"/>
+  <path fill="#fdd835" d="M5.5 14l.8 2.2 2.2.8-2.2.8L5.5 20l-.8-2.2-2.2-.8 2.2-.8z"/>
+</svg>

@@ -1,4 +1,4 @@
-# 🍎 Rotten Apple
+# <img src="assets/icons/apple-red.svg" width="32" height="32" alt=""> Rotten Apple
 
 **Curse any mob with a single bite.**
 
@@ -8,7 +8,7 @@ Requires the companion **Rotten Apple Resource Pack** for custom item models.
 
 ---
 
-## ✨ Features
+## <img src="assets/icons/sparkles.svg" width="22" height="22" alt=""> Features
 
 - **7 mob conversions** — Villagers, Horses, Hoglins, Piglins, Piglin Brutes, Cats, and Nautilus
 - **6 custom foods** — Rotten Apple, Green Apple, Orange, Wither Apple, Ominous Apple, Candied Kelp
@@ -22,7 +22,7 @@ Requires the companion **Rotten Apple Resource Pack** for custom item models.
 
 ---
 
-## 🍏 Custom Items
+## <img src="assets/icons/apple-green.svg" width="22" height="22" alt=""> Custom Items
 
 | Item | How to Get | Effect |
 |------|-----------|--------|
@@ -44,7 +44,7 @@ Requires the companion **Rotten Apple Resource Pack** for custom item models.
 
 ---
 
-## 🧟 Mob Conversions
+## <img src="assets/icons/zombie.svg" width="22" height="22" alt=""> Mob Conversions
 
 | Mob | Becomes | Special Properties |
 |-----|---------|-------------------|
@@ -62,7 +62,7 @@ Requires the companion **Rotten Apple Resource Pack** for custom item models.
 
 ---
 
-## 📦 Wandering Trader Trades
+## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Wandering Trader Trades
 
 New Wandering Traders automatically receive these custom trades:
 
@@ -75,7 +75,7 @@ New Wandering Traders automatically receive these custom trades:
 
 ---
 
-## 🗺️ Loot Distribution
+## <img src="assets/icons/map.svg" width="22" height="22" alt=""> Loot Distribution
 
 **Rotten Apples & Oranges:**
 - Abandoned Mineshaft, Desert Pyramid, Simple Dungeon, Jungle Temple, Underwater Ruins, Village houses (Plains, Desert, Taiga, Snowy)
@@ -98,7 +98,7 @@ New Wandering Traders automatically receive these custom trades:
 
 ---
 
-## 🎮 Testing
+## <img src="assets/icons/gamepad.svg" width="22" height="22" alt=""> Testing
 
 Use the built-in test loot table to get one of every custom item:
 
@@ -108,7 +108,7 @@ Use the built-in test loot table to get one of every custom item:
 
 ---
 
-## 📥 Installation
+## <img src="assets/icons/inbox.svg" width="22" height="22" alt=""> Installation
 
 ### Datapack
 
@@ -125,7 +125,7 @@ Use the built-in test loot table to get one of every custom item:
 
 ---
 
-## 🎮 Compatibility
+## <img src="assets/icons/gamepad.svg" width="22" height="22" alt=""> Compatibility
 
 | | |
 |---|---|
@@ -136,7 +136,7 @@ Use the built-in test loot table to get one of every custom item:
 
 ---
 
-## 🏆 Advancements
+## <img src="assets/icons/trophy.svg" width="22" height="22" alt=""> Advancements
 
 | Advancement | Description | Reward |
 |-------------|-------------|--------|

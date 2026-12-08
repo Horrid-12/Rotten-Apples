@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Map">
+  <path fill="#8d6e63" d="M3 6l6-2v14l-6 2z"/>
+  <path fill="#d7ccc8" d="M9 4l6 2v14l-6-2z"/>
+  <path fill="#bcaaa4" d="M15 6l6-2v14l-6 2z"/>
+  <path fill="none" stroke="#6d4c41" stroke-width=".8" d="M9 4v14M15 6v14"/>
+  <path fill="none" stroke="#e53935" stroke-width="1.6" stroke-linecap="round" d="M10.8 10l2.4 2.4m0-2.4l-2.4 2.4"/>
+</svg>
