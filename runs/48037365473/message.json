@@ -1,0 +1,69 @@
+{
+  "subject": "Replace README emoji headings with SVG icons",
+  "body": "Replaces the emoji used in README section headings with inline `<img>` references to new SVG icons.\n\n- Adds icon files under `assets/icons/`: apple-red, apple-green, sparkles, zombie, package, map, gamepad, inbox, and trophy.\n- Updates the README title and section headings for Features, Custom Items, Mob Conversions, Wandering Trader Trades, Loot Distribution, Testing, Installation, Compatibility, and Advancements.\n- Uses the existing `assets/icons/gamepad.svg` for both Testing and Compatibility headings.",
+  "done": "- Converts README emoji headings to SVG-backed images.\n- Adds nine new SVG icon assets with defined colors and aria-label metadata.\n- Keeps all existing README section text and tables unchanged.",
+  "notDone": "- Nothing obvious from the diff.\n- The diff does not show the icons rendered in any Markdown viewer.",
+  "next": "- Verify the relative `assets/icons/...` paths resolve correctly where the README is displayed.\n- Check that GitHub or the target renderer displays the SVGs as expected.\n- Confirm the empty `alt=\"\"` attributes and the choice to reuse `gamepad.svg` for two headings are intentional.",
+  "files": [
+    {
+      "path": "README.md",
+      "additions": 10,
+      "deletions": 10,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/apple-green.svg",
+      "additions": 5,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/apple-red.svg",
+      "additions": 5,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/gamepad.svg",
+      "additions": 8,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/inbox.svg",
+      "additions": 4,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/map.svg",
+      "additions": 7,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/package.svg",
+      "additions": 6,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/sparkles.svg",
+      "additions": 5,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/trophy.svg",
+      "additions": 6,
+      "deletions": 0,
+      "binary": false
+    },
+    {
+      "path": "assets/icons/zombie.svg",
+      "additions": 8,
+      "deletions": 0,
+      "binary": false
+    }
+  ]
+}
